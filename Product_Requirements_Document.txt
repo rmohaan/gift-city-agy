@@ -1,0 +1,422 @@
+Product Requirements Document (PRD)
+GIFT City Mutual Funds: Attracting Foreign Investment into India
+Document Version: 1.0Date: February 2026Prepared For: Fund Management Entities, Asset Management Companies, IFSCA StakeholdersScope: Mutual Fund Products in GIFT City IFSC targeting Foreign Investors (NRIs, OCIs, Foreign Nationals, Institutional Investors)
+
+1. Executive Summary
+GIFT City (Gujarat International Finance Tec-City) International Financial Services Centre (IFSC) represents India's strategic gateway for global capital flows. This PRD outlines the product framework, regulatory architecture, and use cases for mutual fund products designed to attract foreign investment into Indian markets through IFSCA-regulated structures [[1]][[2]].
+Key Value Proposition:
+	•	Tax-efficient, USD-denominated investment vehicles with simplified compliance
+	•	Unified regulatory oversight by IFSCA (replacing multiple domestic regulators)
+	•	Full repatriability and foreign currency settlement
+	•	Access to India's growth story without traditional FPI/onshore complexities [[33]][[40]]
+
+2. Problem Statement
+2.1 Current Challenges for Foreign Investors in Indian Mutual Funds
+Challenge
+Impact
+Complex FEMA/RBI compliance for cross-border flows
+High operational friction, delayed onboarding
+Currency conversion costs & INR volatility risk
+Erosion of returns for USD-based investors
+Multiple regulatory interfaces (SEBI, RBI, IRDAI)
+Compliance overhead, regulatory uncertainty
+Limited tax treaty optimization
+Suboptimal post-tax returns
+PAN/Aadhaar requirements for non-residents
+Exclusion of eligible investor segments
+2.2 Market Opportunity
+	•	India's GDP growth trajectory (6-7% CAGR) attracts global capital allocation [[2]]
+	•	NRI/OCI population: ~32 million with estimated investable surplus of $300B+ [[20]]
+	•	Global investors seeking emerging market exposure with regulated, transparent structures [[54]]
+	•	GIFT City positioned to compete with Singapore/Dubai as offshore India access point [[4]]
+
+3. Product Vision & Goals
+3.1 Vision
+Enable seamless, tax-efficient, and compliant access to Indian capital markets for global investors through IFSCA-regulated mutual fund structures domiciled in GIFT City.
+3.2 Strategic Goals (12-24 Months)
+Goal
+Metric
+Target
+Attract foreign AUM
+Total committed capital
+$5B+
+Expand product suite
+Number of live schemes
+50+ across asset classes
+Improve investor experience
+Onboarding TAT
+<5 business days
+Enhance tax efficiency
+Effective tax rate for non-residents
+≤10% vs. 30%+ onshore
+Drive distribution
+Active distribution partners
+100+ global intermediaries
+
+4. Target User Personas
+4.1 Primary Personas
+Persona
+Profile
+Investment Objective
+NRI Professional
+US/UK-based Indian expat, $100K-$500K investable assets
+India equity exposure with USD settlement, simplified tax compliance
+OCI Family Office
+Multi-generational wealth, $1M+ AUM
+Long-term India allocation via professionally managed, regulated structures
+Foreign Institutional Investor
+Asset manager, pension fund, sovereign wealth
+Scalable India exposure with institutional-grade reporting & governance
+Global HNI
+Non-Indian foreign national seeking EM diversification
+Access to India growth via internationally compliant, English-language documentation
+4.2 Excluded Segments
+	•	Indian residents (except via LRS route for outbound funds) [[36]]
+	•	Investors from FATF blacklisted/grey-listed jurisdictions [[2]]
+	•	US/Canada residents (due to PFIC/complex tax reporting) [[59]]
+
+5. Product Architecture
+5.1 Fund Structure Taxonomy
+GIFT City Mutual Fund Universe
+├── By Capital Flow Direction
+│   ├── Inbound Funds: Foreign capital → Indian assets
+│   ├── Outbound Funds: Indian capital (via LRS) → Global assets
+│   └── Feeder-Master Structures: IFSC feeder → Onshore/Offshore master
+│
+├── By Investor Type
+│   ├── Retail Schemes: Open to public, min. $500 investment [[2]]
+│   ├── Restricted Schemes: Accredited investors, min. $150K [[64]]
+│   └── Venture Capital Schemes: Start-up/early-stage focus
+│
+├── By Asset Class
+│   ├── Equity: India-focused, global, thematic, sectoral
+│   ├── Fixed Income: Sovereign, corporate, USD/INR bonds
+│   ├── Multi-Asset: Dynamic allocation across equities, debt, gold
+│   └── Alternative: REITs, InvITs, private credit (via AIF wrapper)
+│
+└── By Listing Status
+    ├── Unlisted (traditional mutual fund structure)
+    └── Exchange-Traded Funds (listed on India INX/NSE IX)
+5.2 Core Product Features
+Feature
+Specification
+Rationale
+Currency Denomination
+USD (primary), EUR, GBP, SGD options
+Eliminates FX conversion friction for foreign investors [[38]]
+Minimum Investment
+Retail: $500; Restricted: $150K; AIF: $75K [[66]]
+Tiered access balancing retail inclusion and institutional scalability
+Subscription/Redemption
+T+2 settlement, daily NAV, foreign currency wire
+Aligns with global fund standards
+Distribution Channels
+Direct (AMC), IFSC banks, global distributors, digital platforms
+Multi-channel accessibility [[25]]
+Reporting
+English-language factsheets, quarterly reports, ESG disclosures
+Meets international investor expectations
+KYC/AML
+Passport + foreign address proof + TIN; no PAN/Aadhaar required [[33]]
+Simplified onboarding for non-residents
+
+6. Regulatory & Compliance Framework
+6.1 Governing Regulations
+Regulation
+Authority
+Key Provision
+IFSCA (Fund Management) Regulations, 2025
+IFSCA [[60]]
+Unified framework for FME registration, scheme approval, investor protection
+IFSCA (Investment by IIO) Regulations, 2022
+IFSCA [[16]]
+Guidelines for Indian Investment Offices investing via IFSC
+SEBI (FPI) Regulations, 2019 (as amended)
+SEBI [[14]]
+FPI registration requirement for funds investing in Indian listed securities
+FEMA (IFSC) Regulations, 2015
+RBI
+IFSC treated as "non-resident" territory for exchange control purposes
+6.2 FME Registration Requirements
+Parameter
+Authorized FME
+Registered FME (Non-Retail)
+Registered FME (Retail)
+Minimum Net Worth
+$75,000
+$500,000
+$1,000,000
+Key Management Personnel
+1 (Principal Officer)
+2 (PO + Compliance/Risk)
+3 (PO + Compliance/Risk + Additional KMP)
+Eligible Schemes
+Venture Capital only
+Restricted Schemes
+Retail Schemes + ETFs
+Investor Base
+Accredited investors only
+Accredited + $150K+ investors
+All investors including retail
+Source: IFSCA Fund Management Regulations, 2025 [[60]][[69]]
+6.3 FPI Registration Pathways for India Exposure
+When GIFT City funds invest in Indian listed securities, FMEs must register as Foreign Portfolio Investors (FPIs) with SEBI. Two alternative routes enable enhanced NRI/OCI participation [[68]]:
+Route 1: Documented Participation
+	•	NRI/OCI/RI contribution: Up to 100% of fund corpus
+	•	Requirement: Submit PAN/TIN and economic interest details of all individual constituents to Domestic Depository Participant (DDP)
+	•	Use case: Funds with concentrated ownership or family office structures
+Route 2: Simplified Participation (Preferred for Retail)
+	•	NRI/OCI/RI contribution: Up to 100% without individual document submission
+	•	Conditions:
+	•	FME independently makes investment decisions (no investor influence)
+	•	Single pooled portfolio with pari-passu, pro-rata investor rights
+	•	Minimum 20 investors; no single investor >25% of corpus
+	•	Maximum 20% exposure to any single investee company
+	•	Breach rectification within 3 months
+	•	Enhanced disclosures for group-level concentration
+	•	Use case: Diversified retail/retail-like schemes targeting broad NRI/OCI base
+
+7. Use Cases & Investor Journeys
+7.1 Use Case 1: NRI Investing in Indian Equities (Inbound Fund)
+User Story: "As a US-based NRI, I want to invest in Indian large-cap equities using my USD savings, without opening Indian bank accounts or filing Indian tax returns."
+Journey Flow:
+1. Discovery → AMC website/distributor portal
+2. KYC → Upload passport, US address proof, SSN/TIN; e-sign
+3. Funding → Wire USD from US bank to IFSC escrow account
+4. Allocation → Units allotted at next NAV; SOA issued in USD
+5. Management → Quarterly reports, online dashboard access
+6. Redemption → Request redemption; proceeds wired to US account in USD
+7. Tax Compliance → No Indian TDS; report per US tax rules (consult advisor)
+Key Enablers:
+	•	No PAN/Aadhaar requirement [[33]]
+	•	Capital gains tax exemption for non-residents on IFSC fund units [[96]]
+	•	No GST on fund management fees for offshore clients [[91]]
+	•	Full repatriability without FEMA approvals [[4]]
+7.2 Use Case 2: Foreign Institution Allocating to India (Institutional Inbound)
+User Story: "As a Singapore-based asset manager, I want to allocate $50M to Indian mid-cap equities via a regulated, institutionally-compliant structure with daily liquidity."
+Journey Flow:
+1. Due Diligence → Review PPM, DDQ, IFSCA registration, custodian details
+2. Onboarding → Execute subscription agreement; AML/KYC via institutional process
+3. Capital Call → Wire USD to fund's IFSC bank account
+4. Execution → FME deploys capital into Indian equities via FPI route
+5. Reporting → Monthly fact sheets, quarterly deep-dives, annual audit
+6. Governance → Investor advisory committee, ESG reporting, proxy voting updates
+7. Exit → Secondary transfer or redemption per fund terms
+Key Enablers:
+	•	Institutional-grade custodian (e.g., CDSL/NSDL IFSC depository participants)
+	•	Independent valuation, audit, and compliance oversight
+	•	Alignment with global standards (IOSCO, FATF)
+	•	Treaty-optimized withholding tax rates on Indian dividends/interest [[44]]
+7.3 Use Case 3: Indian Resident Investing Globally (Outbound Fund via LRS)
+User Story: "As an Indian resident, I want to invest $100K in US technology stocks using my LRS quota, managed by a trusted Indian AMC via GIFT City."
+Journey Flow:
+1. LRS Declaration → Submit Form A2 via Indian bank; declare investment purpose
+2. KYC → Domestic KYC + IFSC-specific declarations
+3. Remittance → Bank converts INR to USD; wires to IFSC fund account
+4. Investment → Fund invests in global equities/ETFs per mandate
+5. Monitoring → Track performance in INR/USD via AMC portal
+6. Repatriation → Redemption proceeds returned to Indian bank account in INR/USD
+Key Enablers:
+	•	LRS compliance automation (Form A2 integration) [[36]]
+	•	Exemption from RBI's $7B overseas investment limit for IFSC funds [[8]]
+	•	Currency hedging options to manage INR/USD volatility
+	•	Tax guidance on TCS (20% on LRS remittances >₹7L) and capital gains treatment
+7.4 Use Case 4: Family Office Structuring (Family Investment Fund)
+User Story: "As an OCI family office, I want to pool $10M from family members across 5 countries into a single GIFT City vehicle for flexible India/global allocation."
+Journey Flow:
+1. Structure Design → Select FIF (Family Investment Fund) structure under IFSCA FMR
+2. Documentation → Family constitution, investor declarations, FME appointment
+3. Capital Commitment → Multi-currency contributions aggregated into USD corpus
+4. Investment Strategy → Dynamic allocation across Indian private equity, listed equities, global bonds
+5. Governance → Family investment committee + independent FME oversight
+6. Succession Planning → Units transferable per family governance framework
+Key Enablers:
+	•	FIF structure under IFSCA FMR: No investment concentration limits, flexible tenure [[23]]
+	•	100% NRI/OCI ownership permitted [[61]]
+	•	Pass-through tax treatment for non-resident unitholders [[93]]
+	•	Confidentiality protections for family investor details
+
+8. Tax & Regulatory Incentives
+8.1 Tax Benefits for Non-Resident Investors
+Incentive
+Applicability
+Impact
+Capital Gains Exemption
+Transfer of units of retail/restricted schemes by non-residents (foreign currency consideration) [[96]]
+0% tax vs. 10-20% onshore
+Concessional Withholding
+Dividends/interest from Indian securities held via "Specified Fund"
+10% vs. 20% standard WHT
+No TDS on Fund Income
+Distributions to non-resident unitholders [[95]]
+Improved cash flow, simplified compliance
+GST Exemption
+Fund management fees for offshore clients [[91]]
+~18% cost saving on expenses
+No Indian Tax Return Filing
+If income limited to IFSC fund investments [[33]]
+Reduced compliance burden
+10-Year Tax Holiday
+For FMEs operating in IFSC (subject to conditions) [[49]]
+Lower expense ratios passed to investors
+8.2 Regulatory Advantages
+	•	Unified Regulator: Single-window oversight by IFSCA vs. multiple domestic regulators [[2]]
+	•	FEMA Treatment: IFSC deemed "non-resident" territory; no LRS limits for inbound flows [[16]]
+	•	FPI Flexibility: 100% NRI/OCI participation via Alternate Route-2 [[68]]
+	•	Product Innovation: Faster scheme approval cycles vs. SEBI domestic process [[69]]
+	•	Global Standards: Alignment with IOSCO principles enhances institutional acceptability
+
+9. Technical & Operational Requirements
+9.1 Platform Capabilities
+Module
+Requirement
+Priority
+Investor Onboarding
+Digital KYC with OCR for passports, global AML screening, e-signature
+P0
+Currency Management
+Multi-currency account handling, real-time FX conversion, hedging tools
+P0
+Order Management
+Support for subscription/redemption in USD, NAV calculation in multiple time zones
+P0
+Reporting Engine
+Automated factsheets, tax statements (Form 16A equivalent), regulatory filings
+P1
+Distribution Integration
+API connectivity with global distributors, custodians, fund platforms (e.g., FundRock, Allfunds)
+P1
+Compliance Monitoring
+Real-time tracking of investor concentration, exposure limits, breach alerts
+P0
+Tax Engine
+Automated WHT calculation, DTAA treaty application, tax certificate generation
+P1
+9.2 Integration Requirements
+graph LR
+    A[Investor Portal] --> B[IFSCA SWIT System]
+    C[FME Back-Office] --> D[SEBI FPI Portal]
+    E[Custodian/DP] --> F[CDSL/NSDL IFSC]
+    G[Banking Partner] --> H[IFSC Banking Units]
+    I[Distribution Partners] --> J[Global Fund Platforms]
+    K[Tax Compliance] --> L[Indian Tax Authorities + Foreign Jurisdictions]
+9.3 Data & Security Standards
+	•	Data Residency: Investor data stored in IFSC-approved data centers (GIFT City)
+	•	Encryption: AES-256 for data at rest; TLS 1.3 for data in transit
+	•	Access Control: Role-based access with MFA; audit trails for all transactions
+	•	Compliance Certifications: ISO 27001, SOC 2 Type II for technology vendors
+
+10. Success Metrics & KPIs
+10.1 Product Performance Metrics
+Metric
+Definition
+Target (Year 1)
+Assets Under Management (AUM)
+Total committed capital across schemes
+$1B+
+Investor Acquisition
+New non-resident investors onboarded
+5,000+
+Average Ticket Size
+Mean investment per investor
+$25,000+
+Retention Rate
+% of investors with repeat investments
+≥70%
+Onboarding TAT
+Time from application to first investment
+≤5 business days
+10.2 Operational Excellence Metrics
+Metric
+Definition
+Target
+NAV Accuracy
+% of NAVs published without correction
+≥99.9%
+Redemption Settlement
+% of redemptions settled within T+2
+≥99.5%
+Compliance Breaches
+Number of regulatory limit breaches
+0
+Investor Satisfaction
+Net Promoter Score (NPS) from surveys
+≥50
+10.3 Business Impact Metrics
+Metric
+Definition
+Target (Year 2)
+Market Share
+% of foreign investment into Indian mutual funds via IFSC
+15%+
+Cost Efficiency
+Expense ratio vs. comparable offshore funds
+20-30 bps lower
+Tax Savings Delivered
+Aggregate tax saved by investors vs. onshore route
+$50M+
+Ecosystem Growth
+Number of FMEs, distributors, service partners in GIFT City
+250+ entities
+
+11. Risks & Mitigation Strategies
+Risk
+Impact
+Mitigation
+Regulatory Change
+IFSCA/SEBI policy shifts affecting product viability
+Active regulatory engagement; flexible product architecture; scenario planning
+Tax Treaty Uncertainty
+Changes in DTAA interpretation affecting withholding rates
+Legal opinions on treaty application; investor communication protocols
+Currency Volatility
+INR/USD fluctuations impacting investor returns
+Offer hedged share classes; clear risk disclosures; educational content
+Competition from Singapore/Dubai
+Capital diversion to established offshore hubs
+Emphasize India proximity, cost advantage, regulatory innovation
+Operational Complexity
+Cross-border settlement, multi-jurisdiction compliance
+Invest in integrated technology platform; partner with experienced service providers
+Reputational Risk
+Poor performance or compliance failure deterring investors
+Robust governance framework; independent oversight; transparent reporting
+
+12. Roadmap & Phasing
+Phase 1: Foundation (Months 1-6)
+	•	 Finalize FME registration and core scheme approvals
+	•	 Launch 3-5 pilot inbound equity funds (large-cap, mid-cap, thematic)
+	•	 Onboard 2-3 global distribution partners
+	•	 Implement core investor onboarding and reporting systems
+Phase 2: Scale (Months 7-18)
+	•	 Expand to fixed income, multi-asset, and outbound strategies
+	•	 Integrate with global fund platforms (Allfunds, FundRock)
+	•	 Launch institutional share classes with customized reporting
+	•	 Introduce ESG/sustainable investment mandates
+Phase 3: Innovation (Months 19-36)
+	•	 Develop tokenized fund structures on IFSCA-approved DLT
+	•	 Launch AI-driven personalized portfolio solutions
+	•	 Expand to private markets via AIF feeder structures
+	•	 Establish GIFT City as preferred domicile for India-focused global funds
+
+13. Appendix
+13.1 Glossary
+	•	FME: Fund Management Entity (IFSCA-registered fund manager)
+	•	FPI: Foreign Portfolio Investor (SEBI registration for investing in Indian securities)
+	•	IIO: Indian Investment Office (entity investing from IFSC into India/global markets)
+	•	LRS: Liberalised Remittance Scheme (RBI framework for resident overseas investments)
+	•	PPM: Private Placement Memorandum (offering document for restricted schemes)
+13.2 Key References
+	•	IFSCA (Fund Management) Regulations, 2025 [[60]]
+	•	SEBI Master Circular for FPIs (Dec 2022) [[68]]
+	•	IFSCA Guidelines on KMP Eligibility (July 2025) [[67]]
+	•	EY-HSBC Report: "The GIFT City Advantage" (Dec 2025) [[70]]
+	•	IFSCA Investor Portal: https://ifsca.gov.in [[63]]
+13.3 Stakeholder Contacts
+	•	IFSCA Fund Management Division: fundmanagement@ifsc.gov.in
+	•	SEBI FPI Helpdesk: fpi@sebi.gov.in
+	•	GIFT City Investor Facilitation: invest@giftgujarat.in [[5]]
+
+Disclaimer: This PRD is for internal planning purposes only. All regulatory interpretations should be validated with legal counsel and IFSCA/SEBI authorities. Tax treatments are subject to change based on annual Finance Acts and judicial precedents. Investors must consult qualified tax advisors regarding their specific circumstances.
+Document approved by: [Product Leadership, Compliance, Legal]Next review date: August 2026
+
